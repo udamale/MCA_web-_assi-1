@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">Student Portal</div>
+    <div class="nav-right">
+        <span id="studentNameTop">Hello, Student</span>
+        <button onclick="logout()">Logout</button>
+    </div>
+</header>
+
+<main class="main-content">
+    <section class="profile-section">
+        <img src="student_avatar.png" alt="Student Avatar" class="profile-img">
+        <h2 id="studentName">Ganesh Udamale</h2>
+        <p id="studentID">ID: </p>
+        <p id="studentEmail">udamaleganesh8@gmail.com</p>
+    </section>
+
+    <section class="details-section">
+        <div class="detail-card">
+            <h3>Course</h3>
+            <p id="studentCourse">MCA</p>
+        </div>
+        <div class="detail-card">
+            <h3>Semester</h3>
+            <p id="studentSemester" >1st</p>
+        </div>
+        <div class="detail-card">
+            <h3>GPA</h3>
+            <p id="studentGPA">3.65</p>
+        </div>
+    </section>
+</main>
+
+<script src="profile.js"></script>
+</body>
+</html>
