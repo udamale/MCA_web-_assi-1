@@ -1,0 +1,72 @@
+-------------------- Docker-------------
+------build docker image-------
+ docker build -t myproject .
+
+------ run the docker images ---------
+docker run -dt -p 80:80 myproject
+
+------- check the container is running or not ----
+docker ps
+docker ps  -a  (show the all containers running or execute container)
+
+
+
+
+
+    --- For Ubuntu OS ----
+
+ ------ Update the system------
+sudo apt update
+sudo apt upgrade -y
+
+----- Install Java 17 (required for Jenkins)----
+    sudo apt install -y openjdk-17-jdk
+    java -version
+
+
+-------Add the official Jenkins repository----
+sudo mkdir -p /etc/apt/keyrings
+sudo wget -O /etc/apt/keyrings/jenkins-keyring.asc \
+  https://pkg.jenkins.io/debian-stable/jenkins.io-2026.key
+
+
+------Add the Jenkins apt repository: ----
+echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc] https://pkg.jenkins.io/debian-stable binary/" | sudo tee /etc/apt/sources.list.d/jenkins.list > /dev/null
+
+
+-------Install Jenkins ------
+sudo apt install -y jenkins
+
+
+------Start & enable Jenkins service -----
+sudo systemctl start jenkins
+sudo systemctl enable jenkins
+
+---Check status: ----
+sudo systemctl status jenkins
+
+--- Access Jenkins ----- (Open your browser and go to: )
+http://<server-ip>:8080
+
+
+--------To get the initial admin password:----
+sudo cat /var/lib/jenkins/secrets/initialAdminPassword
+
+
+
+install plugin
+1 piplen stage view
+2 Blue Ocean Pipeline Editor (optionl)
+
+
+
+---------------- Git --------
+fist create the repositry in your github account
+
+git clone 
+
+git add .  // all files and folder add in current dir.
+
+git commit -m " "   //
+
+git push          // push the code in github repositry
